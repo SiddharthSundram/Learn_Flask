@@ -1,0 +1,55 @@
+<!-- creating form with inputs of maths science and history with buttons having some css  -->
+<head>
+    <style>
+        form {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <form action="/form" method="post">
+        <label for="maths">Maths:</label>
+        <input type="number" id="maths" name="maths" required><br>
+
+    <label for="science">Science:</label>
+    <input type="number" id="science" name="science" required><br>
+
+    <label for="history">History:</label>
+    <input type="number" id="history" name="history" required><br>
+
+    <input type="submit" value="Submit">
+</form>
+
+<br>
+
+<h2>Your average marks is: {{ score }}</h2>
